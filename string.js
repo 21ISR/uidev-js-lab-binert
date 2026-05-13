@@ -14,3 +14,9 @@ const year = date.slice(0,4)
 const month = date.slice(5,7)
 const day = date.slice(8,10)
 console.log('3)', `${day}.${month}.${year}`)
+
+const nodejs = "Node.js разработчик"
+console.log('4)', nodejs.startsWith("Node"), nodejs.endsWith("разработчик"));
+
+const num = "42"
+console.log('5)', num.padStart(8, "0"));
