@@ -21,3 +21,20 @@ const students = [
   { name: "Григорий", grade: 4.1, passed: true },
   { name: "Дарья", grade: 2.5, passed: false },
 ]
+const passStud = students.filter(n => n.passed == true)
+const mapStud = passStud.map(n => n.name)
+console.log('3)');
+console.log('   a)', mapStud);
+
+console.log('   b)', students.find(n => n.grade > 4.5));
+
+
+const lenStud = students.length
+const allMarks = students.reduce((acc, n) => acc + n.grade, 0)
+const newMarks = allMarks/lenStud
+console.log('   c)', newMarks.toFixed(1));
+
+const u1 = { name: "Иван", age: 20, city: "Казань" }
+const u2 = { name: "Иван Петров", email: "ivan@mail.ru", city: "Москва" }
+const mergeUsers = {...u1, ...u2}
+console.log('4)', mergeUsers);
