@@ -36,5 +36,15 @@ console.log('   c)', newMarks.toFixed(1));
 
 const u1 = { name: "Иван", age: 20, city: "Казань" }
 const u2 = { name: "Иван Петров", email: "ivan@mail.ru", city: "Москва" }
-const mergeUsers = {...u1, ...u2}
-console.log('4)', mergeUsers);
+function mergeUsers(user1, user2) { return {...user1, ...user2}}
+console.log('4)', mergeUsers(u1, u2));
+
+function countByField(arr, field) {
+return arr.reduce((acc, i) => {
+    const k = i[field]
+    acc[k] = (acc[k] || 0) + 1
+    return acc
+  }, {})
+}
+
+console.log("5)", countByField(students, "passed"))
